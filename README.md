@@ -1,1 +1,1 @@
-# plant_disease_detection-main
+# plant_disease_detection
